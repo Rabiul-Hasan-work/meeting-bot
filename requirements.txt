@@ -1,0 +1,11 @@
+playwright
+python-dotenv
+sounddevice
+scipy
+numpy
+noisereduce
+openai-whisper
+torch
+anthropic
+langdetect
+ffmpeg-python
